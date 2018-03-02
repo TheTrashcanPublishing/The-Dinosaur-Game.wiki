@@ -1,11 +1,8 @@
 # I.	History
 ## A.	Original 1986 Game Look
-
 The current design of this game is based on a simple game that Ray made in 1985-6 on a Commodore 128 in Microsoft Commodore BASIC 7.0 and 8502 machine code using the built in machine language monitor. There are absolutely neither any soft- nor hardcopies of any code, screens, or design for this original game. The only source for information about this game is Ray’s memory of it. Any reference to this game in this document will be labeled TOG for “The Original Game.”
 
 ![](TDG2.bmp)TOG had a start screen with a dark brown ground comprising about the bottom fifth of the screen, a yellow background making up the remainder of the screen and a green dinosaur with a Brontosaurus/Apatosaurus appearance walking across atop the ground from right to left with deep percussive tones played with every step. The size of this dinosaur was approximately a fifth of the screen vertically and a seventh of the screen horizontally, and it was physically about as tall from head to foot as it was long from head to tail. Displayed at about mid-height of the start screen were large letters saying “ARIAS” and under these were medium letters spaced to fit the horizontal space taken up by the large letters saying “S O F T W A R E” and under this were more medium letter saying “Presents THE DINOSAUR GAME.” 
-
- 
 ## B.	Original  Game Music
 The music for TOG was played with the three-voice VIC sound chip in two of its three voices. The lower voice was an organ and the higher voice was a guitar.  
 ## C.	Original  Game Play
@@ -21,6 +18,7 @@ When the fire button was pressed, a spear coming from the player’s position wo
 ##D.	Original  Game Story
 TOG’s story was displayed just before game play began. It was written in the second person (speaking as an unidentified narrator referring to the player as “you” giving exposition directly) and was displayed approximately as follows:
 > YOU ARE A SPECIAL AGENT FOR THE SUPER-SECRET CENTRAL INTELLIGENCE AGENCY (SSCIA). EXTREMELY INTELLIGENT DINOSAURS FROM MILLIONS OF YEARS AGO HAVE INVENTED TIME MACHINES AND ARE USING THEM TO TRAVEL TO THE PRESENT DAY IN ORDER TO KILL OFF ALL HUMANITY AND TAKE OVER THE MODERN WORLD IN ORDER TO ACQUIRE ALL OUR TECHNOLOGY AND INFRASTRUCTURE. THE SSCIA IS SENDING YOU BACK INTO THE DINOSAURS’ ORIGINAL TIME TO ANIHILATE THESE DINOSAURS BEFORE THEY TRAVEL FORWARD IN TIME. YOU MUST USE YOUR ANNIHILATION SPEARS TO TELEPORT THEM INTO OBLIVION BEFORE THEY DEVOUR YOU. THE AGENCY HAS ACQUIRED ONE OF THE DINOSAURS’ TIME MACHINES FOR THIS PURPOSE. PREPARE FOR TRANSPORT.
+
 The basic notion behind the original story is that many dinosaurs were way more intelligent, civilized, and organized than we gave them credit for. Apparently, some of them have developed a method to travel in time and have used it to carefully and inconspicuously travel into the future until they happened upon our time and became envious of all our technology that they desire in order to add to their own. The role of the player is to defeat the dinosaurs before they are able to make this happen. Certain points of background are not explained in the game, such as if the dinosaurs already have their own technology that is advanced enough to travel in time, why would they still desire human technology, and how exactly was the SSCIA able to acquire one of the dinosaurs’ time machines and somehow adapt it for human use. Also, obviously, the name of the secret agency (“the Super-Secret Central Intelligence Agency”) wasn’t very well considered before it’s placement in the story. These are all issues that need work when modernizing the game.
 #II.	Planning for Development of Prototype
 ##A.	Basic Plan for Proto type
